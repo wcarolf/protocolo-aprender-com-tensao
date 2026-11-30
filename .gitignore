@@ -1,0 +1,12 @@
+# dados pessoais e segredos nunca vão para o repositório
+protocolo-act-backup-*.json
+*backup*.json
+.env
+.env.*
+*.pem
+*.key
+*.pdf
+*.docx
+# sistema e temporários
+.DS_Store
+__pycache__/
