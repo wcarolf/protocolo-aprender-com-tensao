@@ -8,13 +8,15 @@
 
 ▶️ **[Usar agora no navegador](https://wcarolf.github.io/protocolo-aprender-com-tensao/)** · sem cadastro e sem senha
 
-Meu sistema pessoal de estudo: prática ativa de lógica, Python, SQL, JSON, redes/APIs e Engenharia de IA. No computador eu resolvo; no celular eu faço leitura ativa.
+Meu sistema pessoal de estudo: prática ativa de lógica, Python, SQL, JSON, redes/APIs e Engenharia de IA. No computador eu resolvo sob tensão; no celular eu leio, quebro e escrevo código nas brechas do dia.
 
-![Hub](docs/imagens/hub.png)
+![Protocolo no PC e Oficina de Código no celular](docs/imagens/capa.png)
 
 ## A dor
 
 Eu precisava praticar Python, SQL e o que mais fosse necessário para evoluir. Com a resposta sempre a um clique, é fácil confundir **reconhecer** uma solução com **saber construí-la**. Criei o Protocolo A.C.T para tentar antes de consultar. É o meu primeiro projeto de vibe coding e desenvolvimento web, construído junto com o Claude.
+
+A outra parte da ideia: eu queria **estudar enquanto trabalhava**, aproveitando as brechas. Por isso o celular não é um enfeite.
 
 🎬 [Assista à demonstração](docs/demo.mp4) (usa respostas de exemplo)
 
@@ -48,11 +50,27 @@ Eu precisava praticar Python, SQL e o que mais fosse necessário para evoluir. C
 
 Há ainda uma **aba de vídeos de estudo** em português do Brasil, por assunto (Curso em Vídeo, Eduardo Mendes, Código Fonte TV, entre outros), no computador e no celular. Na versão pública eles tocam dentro do app (player oficial do YouTube); na minha versão privada, abrem no YouTube. Pertencem aos seus autores.
 
-## Celular: leitura ativa
+## No celular: ler, quebrar e escrever
 
-Sem editor e sem envio. Há 24 problemas de **Treino de Interpretação** em três níveis, com um roteiro para entender e planejar antes de codar, inspirado em [UMPIRE](https://github.com/codepath/compsci_guides/wiki/UMPIRE-Interview-Strategy), [PRIMM](https://static.teachcomputing.org/pedagogy/QR11-PRIMM.pdf) e [How to Design Programs](https://htdp.org/2019-02-24/part_preface.html).
+**Treino de Interpretação:** 24 problemas em três níveis, sem editor, com um roteiro para entender e planejar antes de codar, inspirado em [UMPIRE](https://github.com/codepath/compsci_guides/wiki/UMPIRE-Interview-Strategy), [PRIMM](https://static.teachcomputing.org/pedagogy/QR11-PRIMM.pdf) e [How to Design Programs](https://htdp.org/2019-02-24/part_preface.html).
 
-<img src="docs/imagens/celular-leitura.png" alt="Leitura no celular" width="300">
+**Oficina de Código:** 6 blocos curtos (Iniciante, Intermediário e Avançado), 24 atividades misturadas:
+
+- **Quebrar:** ler um código e explicar por partes;
+- **Prever:** dizer a saída sem executar;
+- **Escrever:** criar funções em Python e consultas em SQL, digitando (colar é bloqueado), com uma barra de símbolos para o teclado do celular.
+
+💡 **Balões de dica** em etapas: ajudam a pensar, sem entregar a resposta. O retorno mostra quantas foram abertas.
+
+O rascunho fica salvo para pausar a qualquer momento, e o **retorno só aparece depois de enviar o bloco**: onde a estrutura do código errou (com a linha), onde pode melhorar e uma lista de verificação para o raciocínio.
+
+> O analisador roda no próprio aparelho. Ele **lê a estrutura** do código, mas **não executa o programa** e não garante que a lógica está certa. Pode deixar passar erros. Na minha versão privada há ainda uma revisão por IA, opcional, instruída a não entregar a solução.
+
+| Dica em balão | Escrevendo no celular | Retorno no fim |
+|---|---|---|
+| ![Dica](docs/imagens/oficina.png) | ![Editor](docs/imagens/oficina-editor.png) | ![Retorno](docs/imagens/oficina-retorno.png) |
+
+A Oficina é um treino à parte: não conta para o progresso do Protocolo.
 
 ## Tempos
 
@@ -81,10 +99,13 @@ src/
     ├── banco.js · caderno.js        exercícios e Caderno
     ├── tempos.js · reflexao.js · videos.js   o que se ajusta
     ├── guarda.js · leitura.js · treino.js
+    ├── oficina.js         tela da Oficina de Código
+    ├── oficina-banco.js · oficina-dicas.js   atividades e dicas
+    ├── analise.js         analisador de estrutura (Python e SQL)
     ├── ambiente.js        versão pública (dados só no navegador)
     └── exercicios.js · dados.js · auth.js · contexto.js · ui.js
 index.html   entrada da versão pública (GitHub Pages)
-tests/       fluxo, versão pública e segurança
+tests/       fluxo, versão pública, Oficina e segurança
 ```
 
 ## Duas formas de usar
@@ -116,6 +137,7 @@ Python com Playwright e Chromium:
 ```bash
 python tests/teste_fluxo.py       # regras do protocolo (alguns minutos)
 python tests/teste_publico.py     # versão pública
+python tests/teste_oficina.py     # Oficina de Código no celular
 python tests/teste_seguranca.py   # segurança e privacidade
 ```
 
@@ -126,6 +148,8 @@ python tests/teste_seguranca.py   # segurança e privacidade
 - Na versão pública não há sincronização, e os dados do navegador podem ser alterados por quem o usa.
 - O PIN da versão privada é uma trava de tela. A proteção dos dados vem da regra de banco que libera acesso somente à dona.
 - A correção por IA pode errar, e o app não executa o código escrito.
+- O analisador da Oficina usa verificações simples: pode não perceber um erro ou apontar algo em um jeito de escrever pouco comum.
+- Os blocos da Oficina ainda não entram no backup em JSON.
 - Os testes usam banco, correção e player **simulados**; não substituem o uso real.
 - Os testes de segurança não são uma auditoria profissional.
 

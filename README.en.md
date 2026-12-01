@@ -8,13 +8,15 @@
 
 ▶️ **[Try it in your browser](https://wcarolf.github.io/protocolo-aprender-com-tensao/)** · no sign-up, no password (interface in Portuguese)
 
-My personal study system: active practice in programming logic, Python, SQL, JSON, networking/APIs and AI Engineering. I solve on desktop and do active reading on my phone. The app's interface is in Portuguese.
+My personal study system: active practice in programming logic, Python, SQL, JSON, networking/APIs and AI Engineering. I solve under tension on desktop; on my phone I read, break down and write code in the gaps of my day. The app's interface is in Portuguese.
 
-![Hub](docs/imagens/hub.png)
+![Protocol on desktop and Code Workshop on mobile](docs/imagens/capa.png)
 
 ## The problem
 
 I needed to practice Python, SQL and everything else required to grow. With answers one click away, it is easy to mistake **recognizing** a solution for **being able to build it**. I created Protocolo A.C.T so I try before I look anything up. It is my first vibe coding and web development project, built together with Claude.
+
+The other half of the idea: I wanted to **study while working**, using the breaks. That is why the mobile side matters.
 
 🎬 [Watch the demo](docs/demo.mp4) (uses sample answers)
 
@@ -38,11 +40,19 @@ I needed to practice Python, SQL and everything else required to grow. With answ
 
 68 exercises: 12 each for Logic, Python, SQL, JSON and Networking/APIs, plus 8 in a final AI Engineering phase. A **study videos tab** lists Brazilian Portuguese videos by subject on desktop and mobile. In the public version they play inside the app (official YouTube player); in my private version they open on YouTube. They belong to their authors.
 
-## Mobile: active reading
+## On mobile: read, break down, write
 
-No editor and no submission. It offers 24 interpretation problems in three levels, with a reading routine inspired by [UMPIRE](https://github.com/codepath/compsci_guides/wiki/UMPIRE-Interview-Strategy), [PRIMM](https://static.teachcomputing.org/pedagogy/QR11-PRIMM.pdf) and [How to Design Programs](https://htdp.org/2019-02-24/part_preface.html).
+**Interpretation practice:** 24 problems in three levels, no editor, with a reading routine inspired by [UMPIRE](https://github.com/codepath/compsci_guides/wiki/UMPIRE-Interview-Strategy), [PRIMM](https://static.teachcomputing.org/pedagogy/QR11-PRIMM.pdf) and [How to Design Programs](https://htdp.org/2019-02-24/part_preface.html).
 
-<img src="docs/imagens/celular-leitura.png" alt="Mobile reading mode" width="300">
+**Code Workshop:** 6 short mixed blocks, 24 activities: **break down** a piece of code, **predict** its output, and **write** Python functions and SQL queries by typing (paste is blocked), with a symbol key bar.
+
+💡 Step-by-step **hint balloons** help you think without giving the answer. Drafts are saved, and **feedback appears only after you submit the block**: where the code structure went wrong (with the line), what to improve, and a reasoning checklist.
+
+> The analyzer runs on your device. It **reads the code structure** but **does not run the program** or prove it is correct, and it can miss mistakes. My private version also has an optional AI review, instructed not to hand over the solution.
+
+| Hint balloon | Typing on the phone | Feedback at the end |
+|---|---|---|
+| ![Hint](docs/imagens/oficina.png) | ![Editor](docs/imagens/oficina-editor.png) | ![Feedback](docs/imagens/oficina-retorno.png) |
 
 ## Timing
 
@@ -74,6 +84,7 @@ They are **separate**: nothing done in the public version reaches me, and it has
 python -m http.server 8000        # run locally, then open http://localhost:8000
 python tests/teste_fluxo.py       # protocol rules (takes a few minutes)
 python tests/teste_publico.py     # public version
+python tests/teste_oficina.py     # mobile Code Workshop
 python tests/teste_seguranca.py   # security and privacy checks
 ```
 
@@ -83,6 +94,7 @@ python tests/teste_seguranca.py   # security and privacy checks
 - Answer keys are in the source code.
 - The PIN is a screen lock. Data protection comes from the owner-only database rule.
 - AI grading can be wrong, and the app does not execute the code you write.
+- The Workshop analyzer uses simple checks: it can miss errors or flag unusual styles. Workshop drafts are not part of the JSON backup yet.
 - Tests use a **simulated** database, grader and video player; they do not replace real use.
 - The security checks are not a professional audit.
 

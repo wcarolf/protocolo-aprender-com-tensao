@@ -8,7 +8,7 @@ import { app, marca } from './contexto.js';
 
 export function telaAcesso() {
   tensao(false);
-  if (app.celular && !app.auth) return mostrar('semauth', [marca(), h('p', { class: 'modo-leitura' }, 'Modo Leitura — Acesse pelo PC para iniciar o Protocolo com Tensão'), h('p', null, 'A configuração inicial da credencial é feita no computador. Depois disso, entre aqui para usar o Treino de Interpretação.')]);
+  if (app.celular && !app.auth) return mostrar('semauth', [marca(), h('p', { class: 'modo-leitura' }, 'Modo Leitura — Acesse pelo PC para iniciar o Protocolo com Tensão'), h('p', null, 'A configuração inicial da credencial é feita no computador. Depois disso, entre aqui para usar o Treino de Interpretação e a Oficina de Código.')]);
   const campo = (id, rotulo, ac) => [h('label', { htmlFor: id }, rotulo), h('input', { type: 'password', id, autocomplete: ac })];
   mostrar('acesso', [marca(),
     h('p', { class: 'dim' }, app.auth ? 'Sistema travado. Acesso exclusivo da proprietária.' : 'Configuração única. Não existe cadastro de outras contas nem recuperação de senha na tela.'),

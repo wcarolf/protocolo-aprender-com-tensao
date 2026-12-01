@@ -81,3 +81,23 @@ a{color:var(--acc);text-underline-offset:3px}
 .publico [data-acao=travar]{display:none}
 .video .btn.mini{align-self:flex-start;margin-top:6px}
 .player iframe{width:100%;aspect-ratio:16/9;border:1px solid var(--borda);border-radius:6px;margin-top:8px;background:#000}
+/* oficina de código (celular) */
+.btn.bloco b,.btn.bloco span{display:block}.btn.bloco span{font-weight:400;font-size:.8rem}
+pre.codigo{max-width:100%;overflow-x:auto;background:#000;border:1px solid var(--borda);border-radius:6px;padding:10px;font:13px/1.6 var(--mono);white-space:pre;tab-size:4}
+textarea.editor{min-height:240px;white-space:pre;overflow-x:auto;font-size:16px}
+textarea.curto.mono{font-family:var(--mono)}
+textarea.curto{font-size:16px}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 6px}
+.tecla{background:var(--sup);border:1px solid var(--borda);border-radius:5px;min-width:42px;min-height:40px;padding:4px 10px;font:14px var(--mono);cursor:pointer}
+.tecla:active{border-color:var(--acc)}
+.dica-area{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:.85rem}
+.dica-botao{border-color:var(--alerta);color:var(--alerta);border-radius:24px}
+.balao{position:relative;flex-basis:100%;margin-top:8px;padding:10px 14px;background:var(--sup);border:1px solid var(--alerta);border-radius:14px;overflow-wrap:anywhere}
+.balao::before{content:"";position:absolute;top:-7px;left:34px;width:12px;height:12px;background:var(--sup);border-left:1px solid var(--alerta);border-top:1px solid var(--alerta);transform:rotate(45deg)}
+.balao p{margin:4px 0 8px}.balao-topo{color:var(--alerta);font:700 .75rem var(--mono)}
+.balao .linha{gap:8px;flex-wrap:wrap}
+.balao.fixo{margin-bottom:14px;font-size:.85rem}.balao.fixo::before{display:none}.balao.fixo p{margin:0}
+.minha{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--borda);padding-left:10px}
+.checar{list-style:none;padding:0}.checar li{margin:8px 0}.checar label{display:flex;gap:8px;align-items:flex-start}
+.lista-erros li{color:var(--alerta);margin:6px 0}.lista-melhorias li,.lista-bons li{margin:6px 0}
+.acertou{color:var(--acc);font-weight:700}.rever{color:var(--alerta);font-weight:700}

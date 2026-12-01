@@ -25,6 +25,8 @@ function gravar(caminho, dados) {
     f.ativo = false; S.pendentes--; pintarSync();
   })();
 }
+/** Documentos próprios de outras áreas (ex.: rascunhos da Oficina), na mesma fila segura. */
+export const gravarDoc = gravar;
 export function salvar() { S.est.rev++; S.est.por = eu; gravar('cofre/estado', S.est); }
 /** Registro de uma tentativa: gravado uma vez, nunca alterado pelo sistema. */
 export function gravarRegistro(k, r) { if (S.regs[k]) return; S.regs[k] = r; gravar('respostas/' + k, r); }

@@ -17,6 +17,8 @@ Em `src/`: index.html, estilo.css e js/ (módulos ES). Sem bibliotecas externas;
 | js/ambiente.js | versão pública |
 | js/guarda.js | celular, tela cheia, bloqueio de colar |
 | js/leitura.js e js/treino.js | leitura no celular |
+| js/oficina.js, js/oficina-banco.js, js/oficina-dicas.js | Oficina de Código e balões de dica |
+| js/analise.js | analisador de estrutura (não executa código) |
 | js/ui.js | DOM, transições, ações data-acao |
 
 ## Conectar as suas funções (js/exercicios.js)

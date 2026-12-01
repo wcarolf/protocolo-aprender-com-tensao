@@ -6,6 +6,7 @@ import * as P from './protocolo.js';
 import { analiseEtapa, analiseModulo, relatorioFinal } from './relatorios.js';
 import { APARELHO, emTelaCheia, pedirTelaCheia, sairTelaCheia, aoSairDaTelaCheia, bloquearColagem } from './guarda.js';
 import { acoesLeitura, telaLeitura } from './leitura.js';
+import { ligarOficina } from './oficina.js';
 import { app, marca, mensagem, alerta } from './contexto.js';
 import { ambientePublico, apagarProgressoPublico } from './ambiente.js';
 import { telaAcesso, ligarAcesso } from './tela-acesso.js';
@@ -72,6 +73,7 @@ P.quandoConcluir(t => {
 ligarAcesso();
 ligarCampos();
 bloquearColagem();
+ligarOficina();
 document.addEventListener('change', ev => { if (ev.target.id === 'importar') importar(ev.target.files[0]); });
 
 ligarAcoes({

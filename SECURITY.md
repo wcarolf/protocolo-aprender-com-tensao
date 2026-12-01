@@ -19,6 +19,7 @@
 | Backup tratado como não confiável: limite de tamanho e campos refeitos | `src/js/tela-hub.js` |
 | YouTube só carrega após o clique, em player isolado, no domínio `youtube-nocookie.com` | `src/js/tela-videos.js` |
 | Recusa abrir dentro de outro site | `src/js/main.js` |
+| A Oficina analisa o código digitado só como texto: nunca o executa | `src/js/analise.js` |
 | Verificações automáticas | `tests/teste_seguranca.py` |
 
 ## Serviços de terceiros
